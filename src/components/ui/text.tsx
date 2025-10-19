@@ -5,11 +5,12 @@ import { cn } from "@/lib/utils";
 const textVariants = cva("", {
   variants: {
     variant: {
-      title: "scroll-m-20 text-4xl font-extrabold tracking-tight text-balance",
-      subtitle: "text-xl text-muted-foreground",
-      muted: "text-muted-foreground",
-      small: "text-sm",
-      default: "leading-7 [&:not(:first-child)]:mt-6",
+      title:
+        "scroll-m-20 text-2xl lg:text-4xl font-extrabold tracking-tight text-balance",
+      subtitle: "text-lg md:text-xl lg:text-2xl text-muted-foreground",
+      muted: "text-sm lg:text-base text-muted-foreground",
+      small: "text-xs lg:text-sm",
+      default: "text-sm lg:text-base leading-7 [&:not(:first-child)]:mt-6",
     },
   },
   defaultVariants: {
